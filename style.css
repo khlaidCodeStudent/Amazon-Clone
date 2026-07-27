@@ -229,3 +229,61 @@ padding-top: 25px;
 .Copyright{
 padding-top: 5px;
 }
+/* ========== MOBILE RESPONSIVE ========== */
+@media (max-width: 768px) {
+    
+    /* Navbar ko 2 line me tod do */
+    .navbar{
+        height: auto;
+        flex-wrap: wrap;
+        padding: 10px;
+    }
+    .nav-search{
+        width: 100%;
+        order: 5; /* search ko sab se neeche le jao */
+        margin-top: 10px;
+    }
+    .nav-logo, .nav-address, .nav-singin, .nav-return, .nav-cart{
+        margin: 5px;
+    }
+
+    /* Panel wali line hide kar do mobile pe */
+    .panel-ops{
+        display: none;
+    }
+    .panel{
+        justify-content: space-between;
+        padding: 0 10px;
+    }
+
+    /* Hero section chota kar do */
+    .hero-section{
+        height: 200px;
+    }
+    .hero-msg{
+        font-size: 0.7rem;
+        height: auto;
+        padding: 10px;
+        text-align: center;
+    }
+
+    /* Boxes 1 line me 2 aa jayen */
+    .box{
+        width: 47%;
+        height: auto;
+    }
+    .box-img{
+        height: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Bilkul chote phone ke liye 1 box 1 line me */
+    .box{
+        width: 95%;
+    }
+    .foot-panel2{
+        flex-direction: column; /* footer ke column neeche aa jayen */
+        height: auto;
+    }
+}
